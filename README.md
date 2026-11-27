@@ -5,11 +5,11 @@ Repositorio creado para guardar las evidencias de participación en diferentes c
 | Competencia / Programa | Proyecto | Enfoque Técnico | Reconocimiento / Estado |
 | :--- | :--- | :--- | :--- |
 | AAKRUTI Innovation Competition 2026 | [Compacta-R](#) | Diseño Mecánico / CAD | [Participante / En curso] |
-| Infomatrix 2026 | [MindSculpt / Hamstr AI](#) | Desarrollo iOS (SwiftUI) | [Participación / Medalla] |
+| Infomatrix 2026 | [MindSculpt](#) | Desarrollo iOS (SwiftUI) | [Participación / Medalla] |
 | Apple Swift Student Challenge 2026 | [MindSculpt](#) | Swift / Core Haptics | Participación |
-| Hackathon Por Amor a Puebla 2026 | [Nombre del Proyecto](#) | Prototipado / Desarrollo | Participación |
-| Hackathon Local 2026 | [ResqGuard / Pipo Cazador](#) | Desarrollo Web / IA | [Participación / Lugar] |
-| MAPI | [MAPI](#) | [Tu área técnica] | [En curso / Participación] |
+| Hackathon Por Amor a Puebla 2026 | [PIPO](#) | Prototipado / Desarrollo | Participación |
+| Hackathon Local 2026 | [/ Hamstr AI](#) | Desarrollo Web / IA | [Participación / Lugar] |
+| MAPI | [MAPI](#) | [Integrado de Modelo de IA local] | [En curso / Participación] |
 
 ## Actividades
 
