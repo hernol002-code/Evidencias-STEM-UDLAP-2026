@@ -14,8 +14,8 @@
 
 ## Evidencias
 
-| Modelo 3D      | Constancia |
+| Constancia     | Modelo 3D |
 |:---:|:---:|
-| ![Render de Compacta-R](evidencias/Render3d.png) | ![Constancia de participación](evidencias/SWW.png) |
+| ![Constancia de participación](evidencias/SWW.png) | ![Render de Compacta-R](evidencias/Render3d.png) |
 
 📁 Archivos CAD, planos y reporte técnico: [repositorio del proyecto](https://github.com/artemio-esp/compacta-r)
