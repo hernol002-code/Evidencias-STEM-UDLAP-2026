@@ -14,7 +14,7 @@
 
 ## Evidencias
 
-| Modelo 3D | Simulación |
+| Modelo 3D | Constancia |
 |:---:|:---:|
 | ![Render de Compacta-R](docs/render.png) | ![Simulación estática de Compacta-R](docs/simulacion.png) |
 
