@@ -16,6 +16,6 @@
 
 | Modelo 3D | Constancia |
 |:---:|:---:|
-| ![Render de Compacta-R](docs/render.png) | ![Simulación estática de Compacta-R](docs/simulacion.png) |
+| ![Render de Compacta-R](Render3d.png) | ![Constancia de participación](SWW.png) |
 
 📁 Archivos CAD, planos y reporte técnico: [repositorio del proyecto](https://github.com/artemio-esp/compacta-r)
