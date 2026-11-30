@@ -4,11 +4,11 @@ Repositorio creado para guardar las evidencias de participación en diferentes c
 
 | Competencia / Programa | Proyecto | Enfoque Técnico | Reconocimiento / Estado |
 | :--- | :--- | :--- | :--- |
-| AAKRUTI Innovation Competition 2026 | [Compacta-R](./proyectos/compacta-r/README.md) | Diseño Mecánico / CAD | [Participante / En curso] |
-| Infomatrix 2026 | [MindSculpt](./competencias/infomatrix-2026/README.md) | Desarrollo iOS (SwiftUI) | [Participación / Medalla] |
-| Apple Swift Student Challenge 2026 | [MindSculpt](./competencias/apple-swift-student-challenge-2026/README.md) | Swift / Core Haptics | Participación |
-| Hackathon Por Amor a Puebla 2026 | [PIPO](./competencias/hackathon-por-amor-a-puebla-2026/README.md) | Prototipado / Desarrollo | Participación |
-| Hackathon Local 2026 | [/ Hamstr AI](./competencias/hackathon-local-2026/README.md) | Desarrollo Web / IA | [Participación / Lugar] |
+| AAKRUTI Innovation Competition 2026 | [Compacta-R](./competencias/compacta-r/README.md) | Diseño Mecánico / CAD | [Participante / En curso] |
+| Infomatrix 2026 | [MindSculpt](./competencias/mindsculpt/README.md) | Desarrollo iOS (SwiftUI) | [Participación / Medalla] |
+| Apple Swift Student Challenge 2026 | [MindSculpt](./competencias/mindsculpt/README.md) | Swift / Core Haptics | Participación |
+| Hackathon Por Amor a Puebla 2026 | [PIPO](./competencias/pipo/README.md) | Prototipado / Desarrollo | Participación |
+| Hackathon Local 2026 | [Hamstr AI](./competencias/hamstr-ai/README.md) | Desarrollo Web / IA | [Participación / Lugar] |
 | MAPI | [MAPI](./competencias/mapi/README.md) | Integración de Modelo de IA local | [En curso / Participación] |
 
 ## Actividades
