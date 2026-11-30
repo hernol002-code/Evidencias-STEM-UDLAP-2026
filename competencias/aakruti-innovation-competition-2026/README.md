@@ -14,7 +14,7 @@
 
 ## Evidencias
 
-| Modelo 3D | Constancia |
+| Modelo 3D      | Constancia |
 |:---:|:---:|
 | ![Render de Compacta-R](evidencias/Render3d.png) | ![Constancia de participación](evidencias/SWW.png) |
 
