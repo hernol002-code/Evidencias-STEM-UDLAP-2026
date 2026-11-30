@@ -1,4 +1,4 @@
-# AAKRUTI Innovation Competition 2026
+# Compacta-R
 
 > **Compacta-R**: compactador manual de residuos para pepenadores informales.
 
