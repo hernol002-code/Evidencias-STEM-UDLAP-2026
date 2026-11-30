@@ -1,25 +1,21 @@
 # MAPI
 
-> **MAPI**: [Describe brevemente qué hace el proyecto y a quién ayuda.]
+> **MAPI**: aplicación educativa inmersiva en iOS para explorar geografía mediante audio y retroalimentación háptica accesible.
 
-**Integración de modelo de IA local · En curso**
+**Equipo Representativo STEM UDLAP · Tecnología asistiva y educación · San Andrés Cholula, Puebla · 2025–2026**
 
 | | |
 |---|---|
-| **Problema** | [¿Qué problema o necesidad aborda?] |
-| **Solución** | [¿Cómo lo resuelve MAPI?] |
-| **Mi rol** | [Describe tus responsabilidades y contribuciones.] |
-| **Herramientas** | Modelo de IA local; [agrega modelo, lenguajes y herramientas utilizados.] |
-| **Estado** | En curso / Participación |
+| **Problema** | Los materiales tradicionales de geografía y cartografía dependen de la información visual, lo que limita el aprendizaje autónomo e interactivo de personas con discapacidad visual. |
+| **Solución** | Aplicación iOS con un globo terráqueo 3D interactivo que combina reconocimiento de voz, narración geográfica mediante síntesis de audio neural y retroalimentación háptica diferenciada al explorar regiones y datos culturales. |
+| **Mi rol** | Desarrollo iOS en Swift/SwiftUI bajo arquitectura MVVM, integración de síntesis de voz y diseño de respuesta háptica junto con integrantes del equipo STEM UDLAP. |
+| **Herramientas** | Swift, SwiftUI, arquitectura MVVM, AVFoundation, Core Haptics y SceneKit / 3D. |
+| **Estado** | Proyecto institucional en desarrollo activo · Equipo STEM UDLAP. |
 
 ## Evidencias
 
-Guarda las fotos y demás evidencias en la carpeta `evidencias/`.
-
-| Proyecto | Pruebas |
+| Globo terráqueo 3D | Arquitectura o pruebas |
 |:---:|:---:|
-| *Agrega aquí una imagen* | *Agrega aquí una imagen* |
+| Espacio reservado para foto del globo terráqueo 3D. | Espacio reservado para foto de la arquitectura o las pruebas. |
 
-<!-- Para mostrar fotos, reemplaza el texto de las celdas con ![Descripción](evidencias/nombre-de-imagen.jpg). -->
-
-📁 **Repositorio del proyecto:** [Agrega aquí el enlace al repositorio]
+🌍 Código fuente y documentación técnica: [repositorio del proyecto](https://github.com/Abejandr4/mapi)
